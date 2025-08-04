@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Latihan DOM Basic </title>
+</head>
+<body>
+<div id="app"></div>
+<script>
+    //variabel untuk menyimpan elemen dari div app
+    const app = document.getElementById('app');
+    //membuat elemen h1
+    const header = document.createElement('h1');
+    
+    const paragraph = document.createElement('p');
+    const paragraphContent = document.createTextNode('Ini adalah paragraf pertama');
+   
+    const HeaderContent = document.createTextNode('aku belajar DOM basic');
+    header.appendChild(HeaderContent);
+    paragraph.appendChild(paragraphContent);
+    app.appendChild(paragraph);
+    //menambahkan elemen h1 ke dalam div app
+    app.appendChild(header);
+
+</script>
+</body>
+</html>
